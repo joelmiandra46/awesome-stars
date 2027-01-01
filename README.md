@@ -35,7 +35,7 @@
 ## TypeScript 
 
 - [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS) - Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Clau
-- [decionis/govern](https://github.com/decionis/govern) - Govern: one Decionis verdict before a workflow step runs — a deploy, a migration, an infrastructure change, an agent's action — with a signed Decision Dossier of it. GitHub Actions, GitLab CI, Jenkins
+- [decionis/govern](https://github.com/decionis/govern) - Check a deploy, migration or agent action against your policy before a GitHub Actions step runs. GitLab CI and Jenkins are planned.
 
 ## Vue 
 
